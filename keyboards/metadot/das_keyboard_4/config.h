@@ -3,6 +3,4 @@
 
 #pragma once
 
-#define GPIO_INPUT_PIN_DELAY (NUC123_HCLK / 6 / 1000000L)
-
 #define NUC123_USB_WORKAROUND true
